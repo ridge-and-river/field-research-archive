@@ -222,7 +222,7 @@
     "locality": "石狩市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn444520search1",
       "turn444520search3",
@@ -277,6 +277,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "川下海水浴場（はまますピリカ・ビーチ）",
+        "address": "北海道石狩市浜益川下・川下海浜施設内",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "川下海浜公園と海水浴場は隣接。炊事場・トイレは公園設備で、芝生の花火・直火焚火は禁止。",
+        "route": "国道231号から川下海浜公園に隣接する延長620mの砂浜。施設駐車場あり。 公園と海岸の開放範囲は別に確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "石狩観光協会浜益事務所 0133-79-5700",
+        "next": "冬季に閉まる箇所と国道から浜への歩行経路を確認。",
+        "sources": [
+          {
+            "title": "川下海浜公園",
+            "publisher": "石狩市",
+            "date": "2026-06-05",
+            "url": "https://www.city.ishikari.hokkaido.jp/kanko/asobu/1004297.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 43.587252,
+          "longitude": 141.3857439,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/weather/spot/ILSP0000123060_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。川下海浜公園と海水浴場は隣接。炊事場・トイレは公園設備で、芝生の花火・直火焚火は禁止。 公園と海岸の開放範囲は別に確認。 採水未確認。 窓口　石狩観光協会浜益事務所 0133-79-5700。次の確認　冬季に閉まる箇所と国道から浜への歩行経路を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -925,7 +962,7 @@
     "locality": "気仙沼市大島（中山）",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn444520search7",
       "turn444520search16",
@@ -1051,6 +1088,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "小田の浜海水浴場",
+        "address": "宮城県気仙沼市大島・中山",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "県の一般制度。個別適用未確認。宮城県は管理区分を建設・港湾・漁港・林野・農地等に分ける。一般の利用原則だけでは手汲みを判断できない。",
+        "route": "大島東部の半円状の砂浜。遠浅で浜の前に大前見島、観光案内には駐車場70台。 大島・中山の浜の区画を照合する。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認",
+        "contact": "気仙沼市観光協会大島支部 0226-28-3000",
+        "next": "砂浜の管理台帳と閉設期の入口を確認。",
+        "sources": [
+          {
+            "title": "海岸に関する手続き",
+            "publisher": "宮城県",
+            "date": "2024-03-26",
+            "url": "https://www.pref.miyagi.jp/soshiki/ks-doboku/beach001.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "referencePoint": {
+          "latitude": 38.8522,
+          "longitude": 141.62264,
+          "kind": "二次地図の参考点",
+          "url": "https://mapcarta.com/W363070734",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。県の一般制度。個別適用未確認。宮城県は管理区分を建設・港湾・漁港・林野・農地等に分ける。一般の利用原則だけでは手汲みを判断できない。 大島・中山の浜の区画を照合する。 採水未確認。 窓口　気仙沼市観光協会大島支部 0226-28-3000。次の確認　砂浜の管理台帳と閉設期の入口を確認。",
+        "previousSurveyId": "JP-SEA-06-20261225"
       }
     ]
   },
@@ -1063,7 +1137,7 @@
     "locality": "七ヶ浜町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn444520search7",
       "turn444520search16",
@@ -1127,6 +1201,43 @@
           "landmarkOnly": true,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "菖蒲田浜（菖蒲田海水浴場）",
+        "address": "宮城県七ヶ浜町菖蒲田浜",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "県の一般制度。個別適用未確認。県内では管理海岸の種類で窓口が異なる。町の撮影自粛案内と県の海岸管理手続を分ける。",
+        "route": "多賀城駅や本塩釜駅から菖蒲田バス停へ。車は県道58号から誘導看板に従う。 小豆浜〜眺望崎のうち撮影予定区画を特定する。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "宮城県仙台土木事務所 022-297-4118（町の管理者一覧）",
+        "next": "町の撮影条件、県の管理区分、採水の扱いを順に確認。",
+        "sources": [
+          {
+            "title": "海岸に関する手続き",
+            "publisher": "宮城県",
+            "date": "2024-03-26",
+            "url": "https://www.pref.miyagi.jp/soshiki/ks-doboku/beach001.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "referencePoint": {
+          "latitude": 38.2880614,
+          "longitude": 141.063517,
+          "kind": "周辺の目印・菖蒲田浜海浜公園",
+          "url": "https://www.mapion.co.jp/phonebook/M04010/04404/ILSP0083192675_ipclm/",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。県の一般制度。個別適用未確認。県内では管理海岸の種類で窓口が異なる。町の撮影自粛案内と県の海岸管理手続を分ける。 小豆浜〜眺望崎のうち撮影予定区画を特定する。 採水未確認。 窓口　宮城県仙台土木事務所 022-297-4118（町の管理者一覧）。次の確認　町の撮影条件、県の管理区分、採水の扱いを順に確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -1139,7 +1250,7 @@
     "locality": "気仙沼市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn444520search7",
       "turn444520search16",
@@ -1203,6 +1314,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "大谷海水浴場",
+        "address": "宮城県気仙沼市本吉町三島（道の駅大谷海岸前）",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "県の一般制度。個別適用未確認。県の海岸管理区分により担当部局が分かれる。道路から海浜への利用条件は別に確認する。",
+        "route": "道の駅大谷海岸・JR気仙沼線BRTの駅に近い約2kmの遠浅の砂浜。かさ上げした国道が防潮堤を兼ねる。 道の駅側と堤防海側を区別する。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "本吉町観光協会 44-3180（市発表の市内番号。旧観光記事と番号が異なる）",
+        "next": "防潮堤を兼ねる国道の横断路と海浜管理境界を確認。",
+        "sources": [
+          {
+            "title": "海岸に関する手続き",
+            "publisher": "宮城県",
+            "date": "2024-03-26",
+            "url": "https://www.pref.miyagi.jp/soshiki/ks-doboku/beach001.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "referencePoint": {
+          "latitude": 38.813671,
+          "longitude": 141.5660716,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/04205/ILSP0000122996_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。県の一般制度。個別適用未確認。県の海岸管理区分により担当部局が分かれる。道路から海浜への利用条件は別に確認する。 道の駅側と堤防海側を区別する。 採水未確認。 窓口　本吉町観光協会 44-3180（市発表の市内番号。旧観光記事と番号が異なる）。次の確認　防潮堤を兼ねる国道の横断路と海浜管理境界を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -2763,7 +2911,7 @@
     "locality": "横浜市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn251856search6",
       "turn251856search13"
@@ -2833,6 +2981,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "海の公園",
+        "address": "神奈川県横浜市金沢区海の公園10",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "海の公園の催事要領は撮影を別条件と明記。横浜市のロケ案内は原則平日9〜17時で、施設別に事前調整。",
+        "route": "シーサイドライン海の公園南口駅・柴口駅から園内へ。約1kmの人工砂浜。 砂浜側の撮影位置を指定して確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "ロケの相談は横浜フィルムコミッションへ。施設ごとに異なり、市の一般案内を個人の作品撮影に一律適用しない。",
+        "contact": "海の公園管理センター 045-701-3450",
+        "next": "個人撮影が市のロケ許可対象かを公園管理者に確認。",
+        "sources": [
+          {
+            "title": "海の公園を利用希望の皆さまへ",
+            "publisher": "横浜市緑の協会",
+            "date": "未確認",
+            "url": "https://www.hama-midorinokyokai.or.jp/park/uminokouen/4_3/2025/10/71503ea5200984acf1ca391e1c69278060cd3b27.pdf#page=1",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "横浜市内にある公園での撮影について",
+            "publisher": "横浜市",
+            "date": "2026-06-12",
+            "url": "https://www.city.yokohama.lg.jp/kanko-bunka/miryoku/films/rokechi/park.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 35.3392433,
+          "longitude": 139.6328405,
+          "kind": "二次地図の参考点",
+          "url": "https://mapfan.com/spots/SCC%2CJ%2CMSD7",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。海の公園の催事要領は撮影を別条件と明記。横浜市のロケ案内は原則平日9〜17時で、施設別に事前調整。 砂浜側の撮影位置を指定して確認。 採水未確認。 撮影　ロケの相談は横浜フィルムコミッションへ。施設ごとに異なり、市の一般案内を個人の作品撮影に一律適用しない。 窓口　海の公園管理センター 045-701-3450。次の確認　個人撮影が市のロケ許可対象かを公園管理者に確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -2845,7 +3038,7 @@
     "locality": "藤沢市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn251856search6",
       "turn251856search13"
@@ -2923,6 +3116,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "片瀬西浜・鵠沼海水浴場",
+        "address": "神奈川県藤沢市片瀬海岸・鵠沼海岸",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "県藤沢土木は西浜・鵠沼を管轄し、漁港区域を除外。一般撮影のFAQとCM撮影の申請例を区別。",
+        "route": "小田急片瀬江ノ島駅から西浜へ徒歩約3〜5分。鵠沼海岸駅から鵠沼側へ約10分。広く遠浅な砂浜。 片瀬漁港側の境界を照合。",
+        "river": "片瀬地区は境川の河口デルタに沿う。",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "県の一般撮影FAQは許可不要、一時使用届は任意の情報提供。CM・催事等は別途手続例に掲載。漁港区域を除く。",
+        "contact": "藤沢土木事務所 許認可指導課 0466-26-2111（代表、漁港区域外）／江の島海水浴場協同組合 0466-22-8720／神奈川県藤沢土木事務所（資料の問い合わせフォーム）",
+        "next": "作品公開予定、人数、機材、専用使用の有無を伝えて届出区分を確認。",
+        "sources": [
+          {
+            "title": "海岸の許認可",
+            "publisher": "神奈川県藤沢土木事務所",
+            "date": "2025-12-16",
+            "url": "https://www.pref.kanagawa.jp/docs/ex5/kaigan/kyoka.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 35.308216,
+          "longitude": 139.4800134,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/14205/ILSP0000122677_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。県藤沢土木は西浜・鵠沼を管轄し、漁港区域を除外。一般撮影のFAQとCM撮影の申請例を区別。 片瀬漁港側の境界を照合。 採水未確認。 撮影　県の一般撮影FAQは許可不要、一時使用届は任意の情報提供。CM・催事等は別途手続例に掲載。漁港区域を除く。 窓口　藤沢土木事務所 許認可指導課 0466-26-2111（代表、漁港区域外）／江の島海水浴場協同組合 0466-22-8720／神奈川県藤沢土木事務所（資料の問い合わせフォーム）。次の確認　作品公開予定、人数、機材、専用使用の有無を伝えて届出区分を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -3432,7 +3662,7 @@
     "locality": "氷見市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn574973search50",
       "turn135888search15"
@@ -3494,6 +3724,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "島尾海水浴場",
+        "address": "富山県氷見市島尾",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "市の島尾海浜公園は島尾1882。海岸線一帯の呼称は松田江の長浜。",
+        "route": "JR島尾駅から徒歩約5分。白砂の浜、駐車場あり。 公園所在地は浜の降り口の照合用。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "県は一般利用と施設設置・掘削等の許可を区別。少量の海水について地点別の明文は未確認。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "氷見市商工観光課 0766-74-8106／県の海岸相談は氷見土木事務所業務課 0766-72-8205",
+        "next": "園境から海岸までの通路と浜の管理者を確認。",
+        "sources": [
+          {
+            "title": "島尾海浜公園",
+            "publisher": "氷見市",
+            "date": "2020-03-27",
+            "url": "https://www.city.himi.toyama.jp/gyosei/soshiki/toshikeikaku/2/2164.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 36.8314787,
+          "longitude": 137.0137787,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/16205/ILSP0000122865_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。市の島尾海浜公園は島尾1882。海岸線一帯の呼称は松田江の長浜。 公園所在地は浜の降り口の照合用。 採水未確認。 窓口　氷見市商工観光課 0766-74-8106／県の海岸相談は氷見土木事務所業務課 0766-72-8205。次の確認　園境から海岸までの通路と浜の管理者を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -4177,7 +4444,7 @@
     "locality": "下田市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn574973search48"
     ],
@@ -4230,6 +4497,75 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "白浜大浜海水浴場",
+        "address": "静岡県下田市白浜",
+        "access": "未確認",
+        "accessScope": "海水浴場や周辺施設の利用案内を確認。開設期間外の砂浜への一般立入は未確認。",
+        "facts": "県所管一覧で白浜大浜を海浜地に特定。国道東西の同名施設は資料間で表記が揺れる。 2026年開設は7月18日〜8月31日。期間・時間外は監視員不在。",
+        "route": "約700mの砂浜。駐車場あり、夏期有料。 レスポ白浜下車すぐ。国道横断位置は施設名から決めない。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "海側の入口を現地標識と照合し、撮影と手汲みを別に照会。",
+        "sources": [
+          {
+            "title": "白浜大浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110789.html?sa=X&ved=2ahUKEwigkLiMtI6HAxWYFvkAHUEGAuoQyK4DegQIAxAl",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公共施設一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/fuji-853/resource/34006/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.689984,
+          "longitude": 138.97207,
+          "kind": "陸上目印・公衆トイレ台帳004・白浜2738-1地先（東西表記は保留）",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。県所管一覧で白浜大浜を海浜地に特定。国道東西の同名施設は資料間で表記が揺れる。 2026年開設は7月18日〜8月31日。期間・時間外は監視員不在。 レスポ白浜下車すぐ。国道横断位置は施設名から決めない。 採水未確認。 撮影　海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　海側の入口を現地標識と照合し、撮影と手汲みを別に照会。 陸上の目印　公衆トイレ台帳004・白浜2738-1地先（東西表記は保留）（34.689984, 138.97207）。水際・採水点は未確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -5226,7 +5562,7 @@
     "locality": "阪南市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search1",
       "turn957051search3",
@@ -5305,6 +5641,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "箱作海水浴場（ぴちぴちビーチ）",
+        "address": "大阪府阪南市箱作",
+        "access": "未確認",
+        "accessScope": "現状の立入範囲を確定できない。",
+        "facts": "大阪府は箱作・淡輪の両砂浜に面した区域と人工のさとうみ磯浜を区別。園内の車・バイク乗り入れは禁止。 2026年度は利用減等により開設中止。監視体制がなく市は遊泳自粛を要請。公園の終日開放だけでは砂浜・水際への立入を確定できない。",
+        "route": "南海箱作駅から徒歩約15分、白砂の人工海浜。2026年度は市の中止告知を優先。 箱作側の砂浜と人工磯を分ける。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "阪南市まちの活力創造課 072-489-4510、せんなん里海公園 072-494-2626",
+        "next": "海水浴場開設中止後も通れる園内出口を確認。",
+        "sources": [
+          {
+            "title": "せんなん里海公園",
+            "publisher": "大阪府",
+            "date": "2026-04-02",
+            "url": "https://www.pref.osaka.lg.jp/o130340/kishido/kishido-home/satoumi.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "publisher": "阪南市",
+            "title": "令和8年度箱作海水浴場開設中止",
+            "date": "未確認",
+            "checked": "2026-12-26",
+            "url": "https://www.city.hannan.lg.jp/kakuka/mirai/mkatsu/spot/8325.html",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.3409503,
+          "longitude": 135.2000291,
+          "kind": "二次地図の参考点",
+          "url": "https://mapfan.com/spots/SCC3A%2CJ%2C8Y",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。大阪府は箱作・淡輪の両砂浜に面した区域と人工のさとうみ磯浜を区別。園内の車・バイク乗り入れは禁止。 2026年度は利用減等により開設中止。監視体制がなく市は遊泳自粛を要請。公園の終日開放だけでは砂浜・水際への立入を確定できない。 箱作側の砂浜と人工磯を分ける。 採水未確認。 窓口　阪南市まちの活力創造課 072-489-4510、せんなん里海公園 072-494-2626。次の確認　海水浴場開設中止後も通れる園内出口を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -5317,7 +5698,7 @@
     "locality": "岬町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search1",
       "turn957051search3",
@@ -5388,6 +5769,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "淡輪海水浴場（ときめきビーチ）",
+        "address": "大阪府泉南郡岬町淡輪",
+        "access": "未確認",
+        "accessScope": "現状の立入範囲を確定できない。",
+        "facts": "府の公園案内では淡輪側の砂浜と人工磯浜は別。園内の車・バイク乗り入れは禁止。 岬町は2026年度の開設を見送り、事故防止のため遊泳しないよう明示。公園は終日開放だが水際までの立入は未確認。",
+        "route": "南海淡輪駅から徒歩約15分。せんなん里海公園の淡輪側の白砂浜。観光案内の例年の営業情報より町の中止告知を優先。［座標は大阪公式観光情報の案内地図リンクの指定点。水際位置は未確認。］ 淡輪駅側からの歩行経路を対象とする。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "岬町産業観光促進課 072-492-2730、公園 072-494-2626",
+        "next": "町の遊泳自粛と、砂浜の利用可能範囲を個別に確認。",
+        "sources": [
+          {
+            "title": "せんなん里海公園",
+            "publisher": "大阪府",
+            "date": "2026-04-02",
+            "url": "https://www.pref.osaka.lg.jp/o130340/kishido/kishido-home/satoumi.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "publisher": "岬町",
+            "title": "淡輪海水浴場開設中止",
+            "date": "2026-06-09",
+            "checked": "2026-12-26",
+            "url": "https://www.town.misaki.osaka.jp/soshiki/toshi_seibi/sangyo/kannkou/6204.html",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.336343,
+          "longitude": 135.184547,
+          "kind": "案内地図の代表点",
+          "url": "https://osaka-info.jp/spot/tokimeki-beach-tannowa-beach/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。府の公園案内では淡輪側の砂浜と人工磯浜は別。園内の車・バイク乗り入れは禁止。 岬町は2026年度の開設を見送り、事故防止のため遊泳しないよう明示。公園は終日開放だが水際までの立入は未確認。 淡輪駅側からの歩行経路を対象とする。 採水未確認。 窓口　岬町産業観光促進課 072-492-2730、公園 072-494-2626。次の確認　町の遊泳自粛と、砂浜の利用可能範囲を個別に確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -5568,7 +5994,7 @@
     "locality": "南あわじ市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn391809search0",
       "turn391809search2",
@@ -5624,6 +6050,43 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "慶野松原海水浴場",
+        "address": "兵庫県南あわじ市松帆古津路",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "市は慶野松原海岸と遊歩道に延びるプロポーズ街道を紹介。2019年の案内で現在の通行保証はない。",
+        "route": "高速バス「陸の港西淡」からタクシー約10分。松帆古津路の海水浴場駐車場が目印。松林沿いの約2.5kmの白砂浜。［座標は兵庫県観光サイトの案内地図リンクの指定点。水際位置は未確認。］ 松林側から浜へ出る箇所が未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "南あわじ市商工観光課（市代表 0799-43-5001）、開設期間のみ管理事務所 0799-36-5959",
+        "next": "遊歩道から砂浜への段差と現行の工事規制を照合。",
+        "sources": [
+          {
+            "title": "プロポーズ街道",
+            "publisher": "南あわじ市",
+            "date": "2019-09-02",
+            "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/shoukou/puropo-zukawara.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.339092,
+          "longitude": 134.734139,
+          "kind": "案内地図の代表点",
+          "url": "https://www.hyogo-tourism.jp/spot/detail_1072.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。市は慶野松原海岸と遊歩道に延びるプロポーズ街道を紹介。2019年の案内で現在の通行保証はない。 松林側から浜へ出る箇所が未確認。 採水未確認。 窓口　南あわじ市商工観光課（市代表 0799-43-5001）、開設期間のみ管理事務所 0799-36-5959。次の確認　遊歩道から砂浜への段差と現行の工事規制を照合。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -5636,7 +6099,7 @@
     "locality": "白浜町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn762851search50"
     ],
@@ -5705,6 +6168,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "白良浜（白浜海岸公園）",
+        "address": "和歌山県西牟婁郡白浜町744ほか",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "白良浜は都市公園。町は個人の趣味撮影と商業撮影を区別し、白良浜では7・8月に当該撮影許可を出さない。",
+        "route": "白良浜遊歩道沿いの白砂浜約620m。段差のない進入口は未確認。［座標は白浜町の案内地図リンクの指定点。水際位置は未確認。］ 遊歩道と砂浜の境界を確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "町の土砂石類の採取禁止規定から海水取水の可否を判断しない。",
+        "filming": "個人趣味は他者に配慮し許可不要。商業撮影は許可対象。非商業でも一時占用の有無を確認する。",
+        "contact": "白浜町観光課公園施設係 0739-43-6588、県西牟婁振興局 0739-26-7949",
+        "next": "作品発表を伴う個人制作の区分と三脚使用時の占用を確認。",
+        "sources": [
+          {
+            "title": "商業撮影について",
+            "publisher": "白浜町",
+            "date": "2024-04-08",
+            "url": "https://www.town.shirahama.wakayama.jp/soshiki/kanko/koen/shisetsu/park/kouikyoka/satuei/2682.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "publisher": "白浜町",
+            "title": "白良浜は都市公園です",
+            "date": "2025-06-23",
+            "checked": "2026-12-26",
+            "type": "行政",
+            "url": "https://www.town.shirahama.wakayama.jp/soshiki/kanko/koen/gyomu/midokoro/1450338107811.html"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 33.682021,
+          "longitude": 135.344572,
+          "kind": "案内地図の代表点",
+          "url": "https://www.town.shirahama.wakayama.jp/soshiki/kanko/koen/gyomu/midokoro/1454401069122.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。白良浜は都市公園。町は個人の趣味撮影と商業撮影を区別し、白良浜では7・8月に当該撮影許可を出さない。 遊歩道と砂浜の境界を確認。 採水未確認。 撮影　個人趣味は他者に配慮し許可不要。商業撮影は許可対象。非商業でも一時占用の有無を確認する。 窓口　白浜町観光課公園施設係 0739-43-6588、県西牟婁振興局 0739-26-7949。次の確認　作品発表を伴う個人制作の区分と三脚使用時の占用を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -6326,7 +6834,7 @@
     "locality": "出雲市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn762851search49"
     ],
@@ -6475,6 +6983,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "キララビーチ（多伎海水浴場）",
+        "address": "島根県出雲市多伎町多岐（道の駅は135-1）",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "告示266号の岐久は延長3,650m。基点1〜23と24〜34の二つの囲みを記載。延長だけでは階段下の区域を特定できない。",
+        "route": "細かな砂の浜。道の駅キララ多伎の海側階段。海水浴客用の東側臨時駐車場からはトンネル。［座標はしまね観光ナビの案内地図リンクの指定点。水際位置は未確認。］ 道の駅の海側階段を図面との照合起点にする。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "県河川課は海水取水を原則許可不要の自由使用として例示。長時間利用等では届出の場合あり。階段下への適用と持ち帰りは未確認。",
+        "filming": "長時間使用では届出の場合あり。撮影の扱いは別途確認。",
+        "contact": "出雲県土整備事務所 維持管理部管理第一課 0853-30-5632／道の駅キララ多伎 0853-86-9080",
+        "next": "県河川課か出雲県土整備事務所の縦覧図でどの囲みかを確認。長時間利用時の届出も照会。",
+        "sources": [
+          {
+            "title": "県報711号・告示266号",
+            "publisher": "島根県",
+            "date": "2026-04-17",
+            "url": "https://www.pref.shimane.lg.jp/admin/pref/info/kenpou/202604.data/711.pdf#page=8",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "海岸について",
+            "publisher": "島根県河川課",
+            "date": "未確認",
+            "url": "https://www.pref.shimane.lg.jp/kasen/kaigansenyo/",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 35.291331,
+          "longitude": 132.631937,
+          "kind": "案内地図の代表点",
+          "url": "https://www.kankou-shimane.com/destination/20519",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。告示266号の岐久は延長3,650m。基点1〜23と24〜34の二つの囲みを記載。延長だけでは階段下の区域を特定できない。 道の駅の海側階段を図面との照合起点にする。 採水未確認。県河川課は海水取水を原則許可不要の自由使用として例示。長時間利用等では届出の場合あり。階段下への適用と持ち帰りは未確認。 窓口　出雲県土整備事務所 維持管理部管理第一課 0853-30-5632／道の駅キララ多伎 0853-86-9080。次の確認　県河川課か出雲県土整備事務所の縦覧図でどの囲みかを確認。長時間利用時の届出も照会。",
+        "previousSurveyId": "JP-SEA-06-20261225"
       }
     ]
   },
@@ -9315,7 +9868,7 @@
     "locality": "天草市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn391809search6",
       "turn391809search10"
@@ -9369,6 +9922,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "茂串海水浴場",
+        "address": "熊本県天草市牛深町",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "市の地質解説では駐車場から階段を下り、黒い岩の高まりを二つほど越えた先に砂浜がある。平坦な道だけでは到達しない。 市の2026年案内は6月28日～8月31日。ウミガメの産卵地。携帯電話の電波が弱い旨を市が明記。",
+        "route": "海水浴期は有料駐車場40～50台。天然の白砂浜。駐車場からの足場は要確認。座標は天草観光ガイドの地図リンクの指定位置。 階段下は岩場。潮位・濡れた岩・帰路が未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "天草市牛深支所 0969-73-2114",
+        "next": "高波時の閉鎖と岩場を避ける一般通路の有無を確認。",
+        "sources": [
+          {
+            "title": "茂串海水浴場の地質と経路",
+            "publisher": "天草市",
+            "date": "未確認",
+            "url": "https://www.city.amakusa.kumamoto.jp/kiji00312036/3_12036_up_8ux7qzq0.pdf#page=1",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "publisher": "天草市",
+            "title": "海水浴場情報",
+            "date": "2026-05-22",
+            "checked": "2026-12-26",
+            "url": "https://www.city.amakusa.kumamoto.jp/kiji0034634/index.html?fs=e&s=cl",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 32.2044407,
+          "longitude": 129.9970114,
+          "kind": "案内地図の代表点",
+          "url": "https://www.t-island.jp/spot/14",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。市の地質解説では駐車場から階段を下り、黒い岩の高まりを二つほど越えた先に砂浜がある。平坦な道だけでは到達しない。 市の2026年案内は6月28日～8月31日。ウミガメの産卵地。携帯電話の電波が弱い旨を市が明記。 階段下は岩場。潮位・濡れた岩・帰路が未確認。 採水未確認。 窓口　天草市牛深支所 0969-73-2114。次の確認　高波時の閉鎖と岩場を避ける一般通路の有無を確認。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -10209,7 +10807,7 @@
     "locality": "屋久島町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn920507search3",
       "turn343627search4",
@@ -10272,6 +10870,51 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "一湊海水浴場",
+        "address": "鹿児島県熊毛郡屋久島町一湊",
+        "access": "未確認",
+        "accessScope": "夏季の施設開設と臨時閉設の経緯を確認。通常時・期間外の浜への立入は未確認。",
+        "facts": "町は通年のマリンスポーツ利用を案内。駐車場84台。シャワーと更衣室は開設期間内の遊泳時間のみ。 休憩舎2階の監視台へは上がらないよう町が指示。2026年開設は7月18日～9月13日、9～17時。台風で9月3～5日は一時閉設・入水自粛要請。延長の可能性があり再開実績は未確認。",
+        "route": "宮之浦から車約15分、最寄りは矢筈バス停。西に一湊漁港。水深が急に増すと町が注意喚起。座標は町公式地図リンクの指定位置。 西側の漁港と浜を区別。水深が急に増すとの旧注記を維持。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "今回の資料では個人の作品撮影の条件は未確認。",
+        "contact": "屋久島町観光まちづくり課 0997-43-5900",
+        "next": "台風による一時閉設後の現況と冬季の陸側経路を照会。",
+        "sources": [
+          {
+            "title": "一湊海水浴場",
+            "publisher": "屋久島町",
+            "date": "2026-03-10",
+            "url": "https://www.town.yakushima.kagoshima.jp/soshiki/kanko_machizukuri/kankosushin/kankospot/umi/806.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "publisher": "屋久島町",
+            "title": "台風による一時閉設",
+            "date": "2026-09-03",
+            "checked": "2026-12-26",
+            "url": "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/4/3835.html",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 30.455049,
+          "longitude": 130.496006,
+          "kind": "案内地図の代表点",
+          "url": "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/4/2587.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        },
+        "text": "2026-12-26｜第七次調査。町は通年のマリンスポーツ利用を案内。駐車場84台。シャワーと更衣室は開設期間内の遊泳時間のみ。 休憩舎2階の監視台へは上がらないよう町が指示。2026年開設は7月18日～9月13日、9～17時。台風で9月3～5日は一時閉設・入水自粛要請。延長の可能性があり再開実績は未確認。 西側の漁港と浜を区別。水深が急に増すとの旧注記を維持。 採水未確認。 窓口　屋久島町観光まちづくり課 0997-43-5900。次の確認　台風による一時閉設後の現況と冬季の陸側経路を照会。",
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -11738,9 +12381,54 @@
         "sourceLevel": "地点別",
         "carriedForward": [],
         "provisionalId": "TMP-JP-24-06"
+      },
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "国府海水浴場",
+        "address": "島根県浜田市下府町",
+        "access": "立入可能",
+        "accessScope": "観光案内の一般利用。",
+        "facts": "浜田市は国府海岸、唐鐘川、唐鐘漁港を県管理と回答。2024年度に下府川河口付近から東側駐車場付近まで離岸流注意看板を4か所設置。",
+        "route": "JR下府駅から徒歩約10分。駐車場に近い約1kmの白砂の浜。通年のボード利用は観光協会情報。 東側駐車場と注意看板を現地で照合する。看板の位置を採水候補にしない。",
+        "river": "下府川河口と東側駐車場が注意看板区間の両端。河口から予定点までの距離は未測定。",
+        "sampling": "未確認",
+        "samplingNote": "県の浜田事務所は海水取水を申請不要の例とする。固定した取水設備は申請対象。砂浜上の予定点と自然公園の追加条件、作品目的の量・持ち帰りは未確認。",
+        "filming": "未確認。自然公園の区域と機材条件を照合。",
+        "contact": "浜田県土整備事務所管理課 0855-29-5779／浜田市観光協会 0855-24-1085",
+        "next": "県土整備事務所に砂浜と漁港の境界、公園の地種区分、手汲み量と持ち帰りを確認。",
+        "sources": [
+          {
+            "title": "国府海岸への立て看板設置に関する回答",
+            "publisher": "浜田市",
+            "date": "2026-07-01",
+            "url": "https://www.city.hamada.shimane.jp/www/contents/1793183421830/index.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "海岸の許可・申請について",
+            "publisher": "浜田県土整備事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shimane.lg.jp/infra/river/kikan/hamada_kendo/kaigan_shinsei/",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "浜田海岸県立自然公園",
+            "publisher": "島根県",
+            "date": "未確認",
+            "url": "https://www.pref.shimane.lg.jp/infra/nature/shizen/shimane/shimane_kouen/kenritu-shizen-koen/hamada-kaigan/",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "text": "2026-12-26｜第七次調査。浜田市は国府海岸、唐鐘川、唐鐘漁港を県管理と回答。2024年度に下府川河口付近から東側駐車場付近まで離岸流注意看板を4か所設置。 東側駐車場と注意看板を現地で照合する。看板の位置を採水候補にしない。 採水未確認。県の浜田事務所は海水取水を申請不要の例とする。固定した取水設備は申請対象。砂浜上の予定点と自然公園の追加条件、作品目的の量・持ち帰りは未確認。 窓口　浜田県土整備事務所管理課 0855-29-5779／浜田市観光協会 0855-24-1085。次の確認　県土整備事務所に砂浜と漁港の境界、公園の地種区分、手汲み量と持ち帰りを確認。",
+        "previousSurveyId": "JP-SEA-06-20261225"
       }
     ],
-    "researchStatus": "第六次・立入判定「立入可能」・採水未確認"
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認"
   },
   {
     "id": "SEA-27-04",
@@ -11957,5 +12645,783 @@
       }
     ],
     "researchStatus": "第六次・立入判定「立入可能」・採水未確認"
+  },
+  {
+    "id": "SEA-26-04",
+    "name": "すなみ海浜公園",
+    "countryCode": "JP",
+    "region": "中国",
+    "adminArea": "広島県",
+    "locality": "三原市須波西一丁目",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "すなみ海浜公園",
+        "address": "広島県三原市須波西一丁目",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "市が砂浜までのスロープと砂浜用車いす5台の無料貸出（事前申込）を案内。2026年の海水浴期間は7月11日〜8月16日。",
+        "route": "JR須波駅から約2km。協議会案内で幅2.5m、長さ50mのスロープは砂浜まで。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "条例6条は独占利用に許可を要求。別表の業務写真は1人1日230円、業務映画は1件1日3,460円。個人作品への適用は未確認。",
+        "contact": "三原市 0848-67-6014",
+        "next": "北・南のどちらの浜か、末端から水際の距離と閉設期の利用時間を確認。",
+        "sources": [
+          {
+            "title": "三原市すなみ海浜公園",
+            "publisher": "三原市",
+            "date": "2026-07-07",
+            "url": "https://www.city.mihara.hiroshima.jp/soshiki/25/121846.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "すなみ海浜公園設置及び管理条例",
+            "publisher": "三原市",
+            "date": "未確認",
+            "url": "https://www.city.mihara.hiroshima.jp/reiki_int/reiki_honbun/r150RG00000820.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "すなみ海浜公園",
+            "publisher": "瀬戸内・海の路ネットワーク推進協議会",
+            "date": "未確認",
+            "url": "https://www.uminet.jp/play/detail.php?id=76",
+            "checked": "2026-12-26",
+            "type": "観光・団体"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "text": "2026-12-26｜第七次調査。市が砂浜までのスロープと砂浜用車いす5台の無料貸出（事前申込）を案内。2026年の海水浴期間は7月11日〜8月16日。 JR須波駅から約2km。協議会案内で幅2.5m、長さ50mのスロープは砂浜まで。 採水未確認。 撮影　条例6条は独占利用に許可を要求。別表の業務写真は1人1日230円、業務映画は1件1日3,460円。個人作品への適用は未確認。 窓口　三原市 0848-67-6014。次の確認　北・南のどちらの浜か、末端から水際の距離と閉設期の利用時間を確認。",
+        "provisionalId": "TMP-JP-26-04"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-11-04",
+    "name": "サザンビーチちがさき海水浴場",
+    "countryCode": "JP",
+    "region": "関東",
+    "adminArea": "神奈川県",
+    "locality": "茅ヶ崎市",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "サザンビーチちがさき海水浴場",
+        "address": "神奈川県茅ヶ崎市",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "市は砂浜禁煙とバス停を案内。藤沢土木の茅ヶ崎海岸管轄から漁港区域は除かれる。 開設は例年7月第1土曜〜8月31日。",
+        "route": "茅ヶ崎駅南口から徒歩約20分。バスはサザンビーチ入り口など。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "県の一般撮影FAQは許可不要、一時使用届は任意の情報提供。CM・催事等は別途手続例に掲載。漁港区域を除く。",
+        "contact": "茅ヶ崎市 0467-81-7144／神奈川県藤沢土木事務所（資料の問い合わせフォーム）",
+        "next": "漁港との境界、冬季の歩行出口、撮影区分を確認。",
+        "sources": [
+          {
+            "title": "サザンビーチちがさき海水浴場",
+            "publisher": "茅ヶ崎市",
+            "date": "2026-07-15",
+            "url": "https://www.city.chigasaki.kanagawa.jp/kankou_list/koen/1006949/1006955.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "海岸の許認可",
+            "publisher": "神奈川県藤沢土木事務所",
+            "date": "2025-12-16",
+            "url": "https://www.pref.kanagawa.jp/docs/ex5/kaigan/kyoka.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "text": "2026-12-26｜第七次調査。市は砂浜禁煙とバス停を案内。藤沢土木の茅ヶ崎海岸管轄から漁港区域は除かれる。 開設は例年7月第1土曜〜8月31日。 茅ヶ崎駅南口から徒歩約20分。バスはサザンビーチ入り口など。 採水未確認。 撮影　県の一般撮影FAQは許可不要、一時使用届は任意の情報提供。CM・催事等は別途手続例に掲載。漁港区域を除く。 窓口　茅ヶ崎市 0467-81-7144／神奈川県藤沢土木事務所（資料の問い合わせフォーム）。次の確認　漁港との境界、冬季の歩行出口、撮影区分を確認。",
+        "provisionalId": "TMP-JP-11-04"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-05",
+    "name": "白浜中央海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市白浜",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "白浜中央海水浴場",
+        "address": "静岡県下田市白浜",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "白浜海岸北端。長田浜の別称があり白浜大浜と異なる。 2026年開設は7月18日〜8月30日。期間・時間外は監視員不在。",
+        "route": "古根バス停から徒歩1分。磯遊び区域と浜を区別。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "施設と砂浜入口の位置関係を確認。",
+        "sources": [
+          {
+            "title": "白浜中央海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://city.shimoda.shizuoka.jp/category/100300itiban_resort/110790.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "白浜中央海水浴場（長田浜）",
+            "publisher": "下田市観光協会",
+            "date": "未確認",
+            "url": "https://www.shimoda-city.info/shirahama-chuo",
+            "checked": "2026-12-26",
+            "type": "観光・団体"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.700258,
+          "longitude": 138.975194,
+          "kind": "陸上目印・長田海水浴場便所001",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。白浜海岸北端。長田浜の別称があり白浜大浜と異なる。 2026年開設は7月18日〜8月30日。期間・時間外は監視員不在。 古根バス停から徒歩1分。磯遊び区域と浜を区別。 採水未確認。 撮影　海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　施設と砂浜入口の位置関係を確認。 陸上の目印　長田海水浴場便所001（34.700258, 138.975194）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-05"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-06",
+    "name": "九十浜海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市須崎",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "九十浜海水浴場",
+        "address": "静岡県下田市須崎",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "両側が岩場で須崎御用邸に隣接。 2026年開設は7月18日〜8月31日。期間・時間外は監視員不在。",
+        "route": "グリーンエリア前から市案内で徒歩7分。一般道の範囲のみ対象。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "駐車場から浜への勾配・段差と帰路を確認。",
+        "sources": [
+          {
+            "title": "九十浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://city.shimoda.shizuoka.jp/category/100300itiban_resort/110787.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.664446,
+          "longitude": 138.981643,
+          "kind": "陸上目印・グリーンエリア駐車場トイレ034",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。両側が岩場で須崎御用邸に隣接。 2026年開設は7月18日〜8月31日。期間・時間外は監視員不在。 グリーンエリア前から市案内で徒歩7分。一般道の範囲のみ対象。 採水未確認。 撮影　海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　駐車場から浜への勾配・段差と帰路を確認。 陸上の目印　グリーンエリア駐車場トイレ034（34.664446, 138.981643）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-06"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-07",
+    "name": "吉佐美大浜海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市吉佐美",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "吉佐美大浜海水浴場",
+        "address": "静岡県下田市吉佐美",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "長さ約770m。大賀茂川が流入し、河口付近に遊歩道がある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。",
+        "route": "大浜海岸バス停下車すぐ。川沿いの遊歩道と海側を区別。",
+        "river": "大賀茂川が吉佐美大浜に流入。河口付近にはまぼうロード。",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "河口からの距離、潮位、採水時の淡水混入を記録。",
+        "sources": [
+          {
+            "title": "吉佐美大浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-10",
+            "url": "https://city.shimoda.shizuoka.jp/category/100300itiban_resort/110786.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "大賀茂川ボードウォーク",
+            "publisher": "下田市観光協会",
+            "date": "未確認",
+            "url": "https://www.shimoda-city.info/kanko/boardwalk",
+            "checked": "2026-12-26",
+            "type": "観光・団体"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "text": "2026-12-26｜第七次調査。長さ約770m。大賀茂川が流入し、河口付近に遊歩道がある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。 大浜海岸バス停下車すぐ。川沿いの遊歩道と海側を区別。 採水未確認。 撮影　海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　河口からの距離、潮位、採水時の淡水混入を記録。",
+        "provisionalId": "TMP-JP-16-07"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-08",
+    "name": "爪木崎",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市須崎",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "爪木崎",
+        "address": "静岡県下田市須崎",
+        "access": "立入可能",
+        "accessScope": "市が紹介する遊歩道だけ。崖下・水際は未確認。",
+        "facts": "市が須崎漁港・小白浜からの遊歩道を紹介。俵磯には断崖がある。",
+        "route": "爪木崎バス停から遊歩道へ。水際に下りられる位置は未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "一般通路から到達できる浜と自然公園の規制を確認。断崖は経路に含めない。",
+        "sources": [
+          {
+            "title": "須崎遊歩道",
+            "publisher": "下田市",
+            "date": "2026-03-16",
+            "url": "https://city.shimoda.shizuoka.jp/category/100600aruiteikou/158846.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "爪木崎",
+            "publisher": "下田市",
+            "date": "2024-01-17",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100100midokoro/110772.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.661057,
+          "longitude": 138.98441,
+          "kind": "陸上目印・爪木崎水仙園公衆トイレ010",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。市が須崎漁港・小白浜からの遊歩道を紹介。俵磯には断崖がある。 爪木崎バス停から遊歩道へ。水際に下りられる位置は未確認。 採水未確認。 撮影　海浜地用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　一般通路から到達できる浜と自然公園の規制を確認。断崖は経路に含めない。 陸上の目印　爪木崎水仙園公衆トイレ010（34.661057, 138.98441）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-08"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「立入可能」・採水未確認"
+  },
+  {
+    "id": "SEA-16-09",
+    "name": "鍋田浜海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "鍋田浜海水浴場",
+        "address": "静岡県下田市",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "県所管表は下田港の港湾区域に分類。市案内で駐車場なし。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。",
+        "route": "伊豆急下田駅から徒歩20分、または鍋田口から徒歩5分。入り江。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "下田港の港湾区域用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "港湾区域内での個人の手汲み・撮影と利用できる浜の範囲を確認。",
+        "sources": [
+          {
+            "title": "鍋田浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110788.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.666989,
+          "longitude": 138.935766,
+          "kind": "陸上目印・鍋田浜公衆トイレ006",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。県所管表は下田港の港湾区域に分類。市案内で駐車場なし。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。 伊豆急下田駅から徒歩20分、または鍋田口から徒歩5分。入り江。 採水未確認。 撮影　下田港の港湾区域用の様式。県はMV・婚礼・ドローン撮影等に撮影・取材等届出書を案内。個人の作品撮影は要照会。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　港湾区域内での個人の手汲み・撮影と利用できる浜の範囲を確認。 陸上の目印　鍋田浜公衆トイレ006（34.666989, 138.935766）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-09"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-10",
+    "name": "多々戸浜海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市吉佐美",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "多々戸浜海水浴場",
+        "address": "静岡県下田市吉佐美",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "約450mの白砂浜。温水シャワーは通年利用の案内がある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。",
+        "route": "多々戸浜バス停から徒歩3分。監視所の座標は施設の目印。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "通年設備と閉設期の砂浜利用を分けて確認。",
+        "sources": [
+          {
+            "title": "多々戸浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110792.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公共施設一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/fuji-853/resource/34006/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.661547,
+          "longitude": 138.932577,
+          "kind": "陸上目印・多々戸浜監視所04001-3",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/fuji-853/resource/34006/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。約450mの白砂浜。温水シャワーは通年利用の案内がある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。 多々戸浜バス停から徒歩3分。監視所の座標は施設の目印。 採水未確認。 撮影　参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　通年設備と閉設期の砂浜利用を分けて確認。 陸上の目印　多々戸浜監視所04001-3（34.661547, 138.932577）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-10"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-11",
+    "name": "入田浜海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市吉佐美",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "入田浜海水浴場",
+        "address": "静岡県下田市吉佐美",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "市がソテツ並木と過去のロケ利用を紹介。実績から今回の許可は判断できない。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。",
+        "route": "入田バス停から徒歩3分。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "並木から浜までの一般通路と撮影窓口を確認。",
+        "sources": [
+          {
+            "title": "入田浜海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110785.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.659102,
+          "longitude": 138.926502,
+          "kind": "陸上目印・入田浜公衆便所003",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。市がソテツ並木と過去のロケ利用を紹介。実績から今回の許可は判断できない。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。 入田バス停から徒歩3分。 採水未確認。 撮影　参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　並木から浜までの一般通路と撮影窓口を確認。 陸上の目印　入田浜公衆便所003（34.659102, 138.926502）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-11"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-16-12",
+    "name": "外浦海水浴場",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "下田市柿崎",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-07-20261226",
+        "checked": "2026-12-26",
+        "officialName": "外浦海水浴場",
+        "address": "静岡県下田市柿崎",
+        "access": "未確認",
+        "accessScope": "閉設期を含む一般の浜への立入は未確認。",
+        "facts": "入り江の浜。施設台帳には異なる二つのトイレがある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。",
+        "route": "外浦口バス停から徒歩3分。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "海水だけを容器で汲み作品用に持ち帰る許可・届出、量の条件は未確認。",
+        "filming": "参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。",
+        "contact": "下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108",
+        "next": "二つの施設と一般出入口、カヤック利用区画を地図で照合。",
+        "sources": [
+          {
+            "title": "外浦海水浴場",
+            "publisher": "下田市",
+            "date": "2026-06-04",
+            "url": "https://www.city.shimoda.shizuoka.jp/category/100300itiban_resort/110791.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "公衆トイレ一覧",
+            "publisher": "下田市（静岡県公開）",
+            "date": "未確認",
+            "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "所管一覧・海浜地と港湾区域",
+            "publisher": "静岡県下田土木事務所",
+            "date": "未確認",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/077/825/shokan_v2.pdf",
+            "checked": "2026-12-26",
+            "type": "行政"
+          },
+          {
+            "title": "一時使用届について",
+            "publisher": "静岡県下田土木事務所",
+            "date": "2026-07-30",
+            "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/shimodadoboku/1078278/1077825.html",
+            "checked": "2026-12-26",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "referencePoint": {
+          "latitude": 34.673565,
+          "longitude": 138.972249,
+          "kind": "陸上目印・外浦海水浴場便所002・柿崎841-1地先",
+          "landmarkOnly": true,
+          "usedAsRepresentative": false,
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9500/resource/103991/content.html"
+        },
+        "text": "2026-12-26｜第七次調査。入り江の浜。施設台帳には異なる二つのトイレがある。 2026年開設は7月18日〜8月23日。期間・時間外は監視員不在。 外浦口バス停から徒歩3分。 採水未確認。 撮影　参照した県所管一覧の海浜地欄に同名なし。県の案内に従い市へ所管を照会。届出不要とは判定しない。 窓口　下田市 0558-22-3913／県下田土木事務所維持管理課 0558-24-2108。次の確認　二つの施設と一般出入口、カヤック利用区画を地図で照合。 陸上の目印　外浦海水浴場便所002・柿崎841-1地先（34.673565, 138.972249）。水際・採水点は未確認。",
+        "provisionalId": "TMP-JP-16-12"
+      }
+    ],
+    "researchStatus": "第七次・立入判定「未確認」・採水未確認"
   }
 ]
