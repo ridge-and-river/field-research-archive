@@ -8,7 +8,7 @@
     "locality": "乙部町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「条件付き」・採水未確認",
+    "researchStatus": "第六次・立入判定「条件付き」・採水未確認",
     "sourceRefs": [
       "turn444520search1",
       "turn444520search3",
@@ -63,6 +63,54 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "施設の門限・開設条件や渡航等に依存。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 42.0077588,
+          "longitude": 140.1053831,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04010/01364/ILSP0000081002_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜町の2016年資料に園内スロープと砂浜用・海水浴用車いすの案内。要申込・介助。道の散策等の一般則では園内の採水を判定できない。 撮影：未確認。 採水未確認。 次の確認　貸出の現況と海のプール外の自然の波打ち際への経路を確認。",
+        "officialName": "元和台海浜公園「海のプール」",
+        "address": "北海道乙部町元和",
+        "access": "条件付き",
+        "accessScope": "施設の門限・開設条件や渡航等に依存。",
+        "facts": "町の2016年資料に園内スロープと砂浜用・海水浴用車いすの案内。要申込・介助。道の散策等の一般則では園内の採水を判定できない。",
+        "route": "管理棟前に砂浜。防波堤に囲まれた海水プールと外海を区別する。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認",
+        "contact": "乙部町産業課商工労働観光係 0139-62-2871",
+        "next": "貸出の現況と海のプール外の自然の波打ち際への経路を確認。 閉園期の砂浜利用とプール内の採水手続きを確認。",
+        "sources": [
+          {
+            "title": "バリアフリービーチについて",
+            "publisher": "乙部町",
+            "url": "https://www.town.otobe.lg.jp/section/sangyou/lfsrqq0000000tpj.html",
+            "date": "2016-08-18",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海岸の管理",
+            "publisher": "北海道",
+            "url": "https://www.pref.hokkaido.lg.jp/kn/sbs/dk/147514.html",
+            "date": "2025-03-24",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 42.0077588,
           "longitude": 140.1053831,
@@ -877,7 +925,7 @@
     "locality": "気仙沼市大島（中山）",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn444520search7",
       "turn444520search16",
@@ -955,6 +1003,46 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 38.8522,
+          "longitude": 141.62264,
+          "kind": "二次地図の参考点",
+          "url": "https://mapcarta.com/W363070734",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜12月2日付の休暇村の散歩記事に小田の浜の写真。田中浜まで徒歩5分という説明は別の浜。冬の利用を示唆する参考資料。 撮影：未確認。 採水未確認。 次の確認　大島側の冬季の入口と砂浜への通行を市に確認。",
+        "officialName": "小田の浜海水浴場",
+        "address": "宮城県気仙沼市大島・中山",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "12月2日付の休暇村の散歩記事に小田の浜の写真。田中浜まで徒歩5分という説明は別の浜。冬の利用を示唆する参考資料。",
+        "route": "大島東部の半円状の砂浜。遠浅で浜の前に大前見島、観光案内には駐車場70台。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認",
+        "contact": "気仙沼市観光協会大島支部 0226-28-3000",
+        "next": "大島側の冬季の入口と砂浜への通行を市に確認。 冬季の駐車場から砂浜への通行と公園区域を確認。",
+        "sources": [
+          {
+            "title": "冬の散歩道",
+            "publisher": "休暇村気仙沼大島",
+            "url": "https://qkamura.or.jp/kesen/blog/detail/?id=124592",
+            "date": "2026-12-02",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 38.8522,
           "longitude": 141.62264,
@@ -2072,7 +2160,7 @@
     "locality": "山武市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn252148search0",
       "turn252148search3",
@@ -2144,6 +2232,54 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・窓口訂正｜千葉県は山武市内の海岸を市の直接管理と明記。撮影の第一窓口を県から市へ訂正。砂浜の車両乗入れ・火気は禁止。 撮影：何も置かない撮影や可搬カメラだけでも市へ海岸使用申出書を2週間前までに提出。該当区分は使用料・許可書なし。 採水未確認。 窓口　山武市商工観光課観光係 0475-80-1202。 次の確認　申出書に採水場面を記し、持ち帰りの別手続を市へ確認。",
+        "officialName": "本須賀海水浴場",
+        "address": "千葉県山武市本須賀",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "千葉県は山武市内の海岸を市の直接管理と明記。撮影の第一窓口を県から市へ訂正。砂浜の車両乗入れ・火気は禁止。",
+        "route": "成東駅からバスで成東海岸下車。夏季臨時便は本須賀海岸下車。約500mの砂浜。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "2014年の市広報に本須賀海岸近くの製塩事業で海からバケツで汲む事例がある。正確な採水地点と一般利用者への許可は未確認。県の手続案内は土石・砂の採取を明記し、少量の海水には言及なし。",
+        "filming": "何も置かない撮影や可搬カメラだけでも市へ海岸使用申出書を2週間前までに提出。該当区分は使用料・許可書なし。",
+        "contact": "山武市商工観光課観光係 0475-80-1202",
+        "next": "申出書に採水場面を記し、持ち帰りの別手続を市へ確認。 過去の取水位置、個人が少量を汲む際と作品撮影時の手続きの違いを照会。",
+        "sources": [
+          {
+            "title": "海岸での撮影等一時使用に関する手続",
+            "publisher": "千葉県山武土木事務所",
+            "url": "https://www.pref.chiba.lg.jp/cs-sanbu/kanrishinnsei.html",
+            "date": "2025-05-30",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "山武市の海岸における撮影・興行等による利用",
+            "publisher": "山武市",
+            "url": "https://www.city.sammu.lg.jp/download/page003922.html",
+            "date": "2023-03-22",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 35.548966,
+          "longitude": 140.47028,
+          "kind": "二次地図の参考点",
+          "url": "https://mapfan.com/spots/SCC3A%2CJ%2CG9",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -2156,7 +2292,7 @@
     "locality": "勝浦市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn252148search0",
       "turn252148search3",
@@ -2212,6 +2348,54 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 35.13793,
+          "longitude": 140.26204,
+          "kind": "二次地図の参考点",
+          "url": "https://mapcarta.com/N12944395011",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜市の手続対象には守谷漁港海岸がある。海水浴場全域と同一とは確認できない。 撮影：該当区域は海岸使用届・誓約書・企画書・撮影位置図。漁港施設は別様式。 採水未確認。 窓口　勝浦市観光商工課 0470-73-6641／勝浦市農林水産課水産係 0470-73-6636。 次の確認　渡島へ渡らず白砂側の予定位置を図示して市に所管を照会。",
+        "officialName": "守谷海水浴場",
+        "address": "千葉県勝浦市守谷",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "市の手続対象には守谷漁港海岸がある。海水浴場全域と同一とは確認できない。",
+        "route": "JR上総興津駅から市案内で徒歩15分、県観光案内は約8分。対岸の渡島まで約170m。白い砂浜側を対象とする。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "該当区域は海岸使用届・誓約書・企画書・撮影位置図。漁港施設は別様式。",
+        "contact": "勝浦市観光商工課 0470-73-6641／勝浦市農林水産課水産係 0470-73-6636",
+        "next": "渡島へ渡らず白砂側の予定位置を図示して市に所管を照会。 徒歩案内の終点と砂浜での撮影・採水の扱いを確認。",
+        "sources": [
+          {
+            "title": "漁港・海岸で撮影・イベント等における手続き",
+            "publisher": "勝浦市",
+            "url": "https://www.city.katsuura.lg.jp/page/1581.html",
+            "date": "2024-01-23",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海水浴",
+            "publisher": "勝浦市",
+            "url": "https://www.city.katsuura.lg.jp/site/city-promotion/3883.html",
+            "date": "2024-08-19",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 35.13793,
           "longitude": 140.26204,
@@ -2751,7 +2935,7 @@
     "locality": "逗子市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn251856search6",
       "turn251856search13"
@@ -2805,6 +2989,70 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 35.288893,
+          "longitude": 139.573796,
+          "kind": "案内地図の代表点",
+          "url": "https://www.zushitrip.com/spot/detail_2.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜入口の段差がなくマットの案内あり。開設期外の設置は未確認。 撮影：県管理海岸は少人数・他者の利用制限なし・工作物なしで手続不要。市FCの通常ロケは前日までに届出、セット1日以上は2週間前までに占用申請。開設中は原則1週間前までに連絡。 採水未確認。 次の確認　作品公開を伴う個人撮影の区分を県と市に確認。",
+        "officialName": "逗子海岸",
+        "address": "神奈川県逗子市",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "入口の段差がなくマットの案内あり。開設期外の設置は未確認。",
+        "route": "JR逗子駅東口か逗子・葉山駅北口から徒歩約15分。遠浅の砂浜。",
+        "river": "東側に田越川。市の報告では川の堆積砂を西浜へ戻す養浜を実施。",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "県管理海岸は少人数・他者の利用制限なし・工作物なしで手続不要。市FCの通常ロケは前日までに届出、セット1日以上は2週間前までに占用申請。開設中は原則1週間前までに連絡。",
+        "contact": "逗子市経済観光課 046-873-1111（代表）",
+        "next": "作品公開を伴う個人撮影の区分を県と市に確認。西浜は満潮時の足場に注意。 最新の養浜区間と満潮時でも戻れる通路を確認。",
+        "sources": [
+          {
+            "title": "よくあるご質問・海岸での撮影",
+            "publisher": "神奈川県横須賀土木事務所",
+            "url": "https://www.pref.kanagawa.jp/docs/wk7/cnt/f12379/p36918.html",
+            "date": "2026-01-13",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "逗子フィルムコミッション FAQ",
+            "publisher": "逗子市",
+            "url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/kanko/1004412/1004416.html",
+            "date": "2026-04-13",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海水浴場開設期間中の撮影",
+            "publisher": "逗子市",
+            "url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/kanko/1004412/1013129.html",
+            "date": "2025-08-13",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "ブルーフラッグ認証ビーチ",
+            "publisher": "逗子海水浴場公式サイト",
+            "url": "https://zushi-beach.jp/flag/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "施設・団体"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 35.288893,
           "longitude": 139.573796,
@@ -3332,7 +3580,7 @@
     "locality": "内灘町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn866142search48",
       "turn866142search53"
@@ -3402,6 +3650,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　内灘町企画振興課 076-286-6727／津幡土木 076-289-4161。 次の確認　個人と同行者の人数、三脚位置を伝え団体扱いか確認。",
+        "officialName": "内灘海岸",
+        "address": "石川県河北郡内灘町",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "【地域の制度・適用未確認】石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。",
+        "route": "内灘駅から徒歩約15分。波打ち際まで約200mの砂浜。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "県水産課の海岸保全区域手続は砂を含む土石の採取等を対象とする。水だけの手汲みへの適用と当該地点の所管は未確認。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "内灘町企画振興課 076-286-6727／津幡土木 076-289-4161",
+        "next": "個人と同行者の人数、三脚位置を伝え団体扱いか確認。 活動エリア図で一般利用者の動線と工事区間を確認。",
+        "sources": [
+          {
+            "title": "海岸の一時使用届",
+            "publisher": "石川県",
+            "url": "https://www.pref.ishikawa.lg.jp/kasen/kaiganichijishiyo.html",
+            "date": "2026-07-16",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 36.6425184,
+          "longitude": 136.6242646,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/17365/ILSP0000122847_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -3414,7 +3702,7 @@
     "locality": "羽咋市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn866142search48",
       "turn866142search53"
@@ -3484,6 +3772,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　石川県羽咋土木事務所 0767-22-1225。 次の確認　個人と同行者の人数、三脚位置を伝え団体扱いか確認。",
+        "officialName": "千里浜海岸",
+        "address": "石川県羽咋市〜羽咋郡宝達志水町今浜",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "【地域の制度・適用未確認】石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。",
+        "route": "波打ち際も車が通る遠浅の砂浜。歩車分離が確保できる入口は未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "県水産課の海岸保全区域手続は砂を含む土石の採取等を対象とする。水だけの手汲みへの適用と当該地点の所管は未確認。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "石川県羽咋土木事務所 0767-22-1225",
+        "next": "個人と同行者の人数、三脚位置を伝え団体扱いか確認。 採水候補を市町別に区別し、車両規制と歩行者の範囲を照会。",
+        "sources": [
+          {
+            "title": "海岸の一時使用届",
+            "publisher": "石川県",
+            "url": "https://www.pref.ishikawa.lg.jp/kasen/kaiganichijishiyo.html",
+            "date": "2026-07-16",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 36.8939749,
+          "longitude": 136.7658457,
+          "kind": "千里浜海水浴場側の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/17207/ILSP0000122861_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -3496,7 +3824,7 @@
     "locality": "志賀町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn866142search48",
       "turn866142search53"
@@ -3566,6 +3894,46 @@
         "sampling": "未確認",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 37.1487779,
+          "longitude": 136.7098356,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/17384/ILSP0000123169_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】志賀町での海岸の一時使用届は羽咋土木事務所が窓口。石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　志賀町観光協会 0767-42-0355／海岸の一時使用届は石川県羽咋土木事務所 0767-22-1225。 次の確認　個人と同行者の人数、三脚位置を伝え団体扱いか確認。",
+        "officialName": "増穂浦海岸",
+        "address": "石川県羽咋郡志賀町",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "【地域の制度・適用未確認】石川県は自由使用の範囲でも団体利用に一時使用届と位置図を求める。他者が権限に基づき管理する土地を除く。",
+        "route": "約4kmの砂浜。ベンチ側を照合起点とし、旧施設を経由する通路は未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "県水産課の海岸保全区域手続は砂を含む土石の採取等を対象とする。水だけの手汲みへの適用と当該地点の所管は未確認。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "志賀町観光協会 0767-42-0355／海岸の一時使用届は石川県羽咋土木事務所 0767-22-1225",
+        "next": "個人と同行者の人数、三脚位置を伝え団体扱いか確認。 施設外の公道からの降り口と侵食対策工事の有無を確認。",
+        "sources": [
+          {
+            "title": "海岸の一時使用届",
+            "publisher": "石川県",
+            "url": "https://www.pref.ishikawa.lg.jp/kasen/kaiganichijishiyo.html",
+            "date": "2026-07-16",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 37.1487779,
           "longitude": 136.7098356,
@@ -3874,7 +4242,7 @@
     "locality": "熱海市東海岸町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn574973search48"
     ],
@@ -3944,6 +4312,46 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 35.098541,
+          "longitude": 139.077187,
+          "kind": "行政公開データの施設代表点",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/12708/resource/105384/content.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": true
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜市の制作向け案内は通行や利用者の移動を伴う撮影について説明。 撮影：映画・ドラマ・CM等は公共施設で許可・支援を見合わせ。個人の手持ち撮影の可否は未確認。 採水未確認。 次の確認　通行を止めない撮影と三脚使用を分けて確認。",
+        "officialName": "熱海サンビーチ",
+        "address": "静岡県熱海市東海岸町",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "市の制作向け案内は通行や利用者の移動を伴う撮影について説明。",
+        "route": "市街地に面した長さ400mの砂浜。近隣市営駐車場を案内。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "映画・ドラマ・CM等は公共施設で許可・支援を見合わせ。個人の手持ち撮影の可否は未確認。",
+        "contact": "熱海市維持管理室 0557-86-6218",
+        "next": "通行を止めない撮影と三脚使用を分けて確認。 施設位置から水際までの段差と手汲みの取り扱いを確認。",
+        "sources": [
+          {
+            "title": "制作部さん、いらっしゃい！",
+            "publisher": "熱海市",
+            "url": "https://www.city.atami.lg.jp/shisei/koho/1001534/1001543.html",
+            "date": "2023-05-11",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 35.098541,
           "longitude": 139.077187,
@@ -5471,7 +5879,7 @@
     "locality": "岩美町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search48",
       "turn957051search4"
@@ -5541,6 +5949,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　浦富観光協会 0857-72-1313、県東部の海岸相談 0857-20-3604。 次の確認　砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。",
+        "officialName": "浦富海水浴場",
+        "address": "鳥取県岩美郡岩美町浦富",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。",
+        "route": "荒砂神社付近・第一駐車場付近の2か所。約1.5kmの遠浅の砂浜。［座標は鳥取市観光サイトの案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "浦富観光協会 0857-72-1313、県東部の海岸相談 0857-20-3604",
+        "next": "砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。 2区画の所管と国立公園の規則を確認。",
+        "sources": [
+          {
+            "title": "海岸の土地利用",
+            "publisher": "鳥取県",
+            "url": "https://www.pref.tottori.lg.jp/34468.htm",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 35.590461,
+          "longitude": 134.32509,
+          "kind": "案内地図の代表点",
+          "url": "https://www.torican.jp/spot/detail_1450.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -5553,7 +6001,7 @@
     "locality": "鳥取市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「一部区域禁止」・採水未確認",
+    "researchStatus": "第六次・立入判定「一部区域禁止」・採水未確認",
     "sourceRefs": [
       "turn957051search48",
       "turn957051search4"
@@ -5615,6 +6063,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　鳥取市観光・ジオパーク推進課 0857-30-8292、県東部の海岸相談 0857-20-3604。 次の確認　砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。",
+        "officialName": "白兎海水浴場",
+        "address": "鳥取県鳥取市白兎",
+        "access": "一部区域禁止",
+        "accessScope": "特定区域に制限あり。",
+        "facts": "【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。",
+        "route": "白兎神社バス停から海岸へ約4分。弓状の浜。［座標は鳥取市観光サイトの案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "鳥取市観光・ジオパーク推進課 0857-30-8292、県東部の海岸相談 0857-20-3604",
+        "next": "砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。 西側砂浜の動線、上陸禁止の範囲と採水の扱いを確認。市と観光案内で監視時間表記が異なる。",
+        "sources": [
+          {
+            "title": "海岸の土地利用",
+            "publisher": "鳥取県",
+            "url": "https://www.pref.tottori.lg.jp/34468.htm",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 35.526092,
+          "longitude": 134.116081,
+          "kind": "案内地図の代表点",
+          "url": "https://www.torican.jp/spot/detail_1038.html",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -5627,7 +6115,7 @@
     "locality": "米子市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search48",
       "turn957051search4"
@@ -5697,6 +6185,46 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "海水浴場や周辺施設の利用案内を確認。開設期間外の砂浜への一般立入は未確認。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 35.458862,
+          "longitude": 133.362349,
+          "kind": "案内地図の代表点",
+          "url": "https://www.yonago-navi.jp/yonago/kaike/experience-culture/beach-kaike/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　皆生温泉旅館組合 0859-34-2888、県西部の海岸相談 0859-31-9711。 次の確認　砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。",
+        "officialName": "皆生温泉海遊ビーチ",
+        "address": "鳥取県米子市皆生温泉",
+        "access": "未確認",
+        "accessScope": "海水浴場や周辺施設の利用案内を確認。開設期間外の砂浜への一般立入は未確認。",
+        "facts": "【地域の制度・適用未確認】鳥取県は工作物の設置や地形変更等について海岸の許可手続を案内。港湾・漁港海岸は所管が異なる。",
+        "route": "JR米子駅から車で約15分。温泉街前に複数の弧状の浜が連なる。［座標は米子市観光協会の案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "広域の皆生海岸には日野川河口を含む。ビーチと河口の距離は未確認。",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "皆生温泉旅館組合 0859-34-2888、県西部の海岸相談 0859-31-9711",
+        "next": "砂を掘らない手汲みの扱いと港湾・漁港との境界を照会。 護岸工事区間、海遊ビーチの管理境界、河口までの距離を確認。",
+        "sources": [
+          {
+            "title": "海岸の土地利用",
+            "publisher": "鳥取県",
+            "url": "https://www.pref.tottori.lg.jp/34468.htm",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 35.458862,
           "longitude": 133.362349,
@@ -5798,7 +6326,7 @@
     "locality": "出雲市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn762851search49"
     ],
@@ -5875,6 +6403,70 @@
         "sampling": "未確認",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 35.291331,
+          "longitude": 132.631937,
+          "kind": "案内地図の代表点",
+          "url": "https://www.kankou-shimane.com/destination/20519",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜県の計画表で岐久海岸は県管理・水国局所管、保全区域延長3,650m。第五次の水浴場所在地と改正告示の延長に整合。県の散歩コースも砂浜歩行を紹介。 撮影：長時間使用では届出の場合あり。撮影の扱いは別途確認。 採水未確認。 次の確認　道の駅の海側階段直下を県の縦覧図に示し、河川課の自由使用が及ぶか照会。",
+        "officialName": "キララビーチ（多伎海水浴場）",
+        "address": "島根県出雲市多伎町多岐（道の駅は135-1）",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "県の計画表で岐久海岸は県管理・水国局所管、保全区域延長3,650m。第五次の水浴場所在地と改正告示の延長に整合。県の散歩コースも砂浜歩行を紹介。",
+        "route": "細かな砂の浜。道の駅キララ多伎の海側階段。海水浴客用の東側臨時駐車場からはトンネル。［座標はしまね観光ナビの案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "島根県河川課は海水の取水を原則許可不要の自由使用に分類し、長時間使用等は届出の可能性を明記。港湾・漁港など別所管もあり、当該水際の区域と個別規則は未確認。",
+        "filming": "長時間使用では届出の場合あり。撮影の扱いは別途確認。",
+        "contact": "出雲県土整備事務所 維持管理部管理第一課 0853-30-5632／道の駅キララ多伎 0853-86-9080",
+        "next": "道の駅の海側階段直下を県の縦覧図に示し、河川課の自由使用が及ぶか照会。 道の駅の海側階段を下りた地点を告示の平面図に照合。出雲県土整備事務所管理第一課に、同所の自由使用の適用と撮影の届出要否を照会。",
+        "sources": [
+          {
+            "title": "島根沿岸海岸保全基本計画・海岸一覧 東から75",
+            "publisher": "島根県",
+            "url": "https://www.pref.shimane.lg.jp/kasen/gaiyou/index.data/shimaneengan210324.pdf#page=57",
+            "date": "2021-03",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海岸の概況と海岸保全基本計画",
+            "publisher": "島根県",
+            "url": "https://www.pref.shimane.lg.jp/infra/river/kasen/keikaku/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海岸について",
+            "publisher": "島根県河川課",
+            "url": "https://www.pref.shimane.lg.jp/kasen/kaigansenyo/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "多伎キララビーチコース",
+            "publisher": "島根県",
+            "url": "https://www.pref.shimane.lg.jp/medical/kenko/kikan/izumo_hoken/izumokenkotyouju/uxokinnguko-su.data/taki-kirara.pdf#page=1",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 35.291331,
           "longitude": 132.631937,
@@ -6345,7 +6937,7 @@
     "locality": "呉市蒲刈町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「条件付き」・採水未確認",
+    "researchStatus": "第六次・立入判定「条件付き」・採水未確認",
     "sourceRefs": [
       "turn957051search0",
       "turn957051search5"
@@ -6415,6 +7007,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　県民の浜 0823-66-1177、県西部建設事務所呉支所 0823-22-5400。 次の確認　県管理区間の図と施設独自の規約を照合。",
+        "officialName": "広島県立県民の浜海水浴場",
+        "address": "広島県呉市蒲刈町大浦7605",
+        "access": "条件付き",
+        "accessScope": "施設の門限・開設条件や渡航等に依存。",
+        "facts": "【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。",
+        "route": "施設内マリンハウスとび魚が受付の目印。砂浜は長さ約400m、幅約80m。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "県民の浜 0823-66-1177、県西部建設事務所呉支所 0823-22-5400",
+        "next": "県管理区間の図と施設独自の規約を照合。 海水浴場休業時の通路の開閉、施設と県管理海域の境界を確認。",
+        "sources": [
+          {
+            "title": "海域・海岸を利用するには",
+            "publisher": "広島県",
+            "url": "https://www.pref.hiroshima.lg.jp/soshiki/102/1176976676610.html",
+            "date": "2023-03-30",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 34.1637044,
+          "longitude": 132.7445875,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/weather/spot/ILSP0000122471_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -6427,7 +7059,7 @@
     "locality": "竹原市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search0",
       "turn957051search5"
@@ -6489,6 +7121,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　竹原市都市整備課都市計画係 0846-22-7749、県西部建設事務所東広島支所 082-422-6911。 次の確認　県管理区間の図と施設独自の規約を照合。",
+        "officialName": "的場海水浴場",
+        "address": "広島県竹原市港町5丁目6",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。",
+        "route": "的場バス停から徒歩約5分の白砂浜。［座標はひろしま竹原観光ナビの案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "竹原市都市整備課都市計画係 0846-22-7749、県西部建設事務所東広島支所 082-422-6911",
+        "next": "県管理区間の図と施設独自の規約を照合。 車両ゲートとは別の歩行出入口と港湾境界を確認。",
+        "sources": [
+          {
+            "title": "海域・海岸を利用するには",
+            "publisher": "広島県",
+            "url": "https://www.pref.hiroshima.lg.jp/soshiki/102/1176976676610.html",
+            "date": "2023-03-30",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 34.325871,
+          "longitude": 132.921685,
+          "kind": "案内地図の代表点",
+          "url": "https://www.takeharakankou.jp/spot/6702/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -6501,7 +7173,7 @@
     "locality": "大崎上島町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn957051search0",
       "turn957051search5"
@@ -6547,6 +7219,46 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 34.235616,
+          "longitude": 132.846359,
+          "kind": "案内地図の代表点",
+          "url": "https://dive-hiroshima.com/explore/125/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　観光案内掲載窓口 0846-62-1122、県西部建設事務所東広島支所 082-422-6911。 次の確認　県管理区間の図と施設独自の規約を照合。",
+        "officialName": "大串海水浴場",
+        "address": "広島県豊田郡大崎上島町大串3019",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "【地域の制度・適用未確認】広島県管理の海域・海岸では工作物の設置等に許可が必要。施設とその前の海面の管理者を分ける。",
+        "route": "垂水港から車約17分、白水港から約15分。堤防に沿ってキャンプ場がある約1kmの弧状の自然砂浜。［座標は広島県観光連盟の案内地図リンクの指定点。水際位置は未確認。］",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "観光案内掲載窓口 0846-62-1122、県西部建設事務所東広島支所 082-422-6911",
+        "next": "県管理区間の図と施設独自の規約を照合。 堤防から水際へ下りる一般用階段と閉場後の制限を照会。",
+        "sources": [
+          {
+            "title": "海域・海岸を利用するには",
+            "publisher": "広島県",
+            "url": "https://www.pref.hiroshima.lg.jp/soshiki/102/1176976676610.html",
+            "date": "2023-03-30",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 34.235616,
           "longitude": 132.846359,
@@ -7447,7 +8159,7 @@
     "locality": "新居浜市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn391809search4",
       "turn904334search1",
@@ -7511,6 +8223,54 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 33.9905735,
+          "longitude": 133.3302959,
+          "kind": "二次地図の参考点",
+          "url": "https://www.opendata-japan.com/facility_and_place_v5s?category_code=cat_sports_leisure&facility_id=GV-LYU0-BJC5-TIKR",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜新居浜マリーナの指定管理者はマリンパーク新居浜管理共同企業体（2024-04-01〜2029-03-31）。市が水際までの階段を案内するのは親水護岸。 撮影：未確認。公園、マリーナ、護岸で申請先が同じか確認。 採水未確認。 次の確認　階段の最下段と人工浜の管理境界、当日の通行可否を市港湾課へ確認。",
+        "officialName": "マリンパーク新居浜（人工海浜・親水護岸）",
+        "address": "愛媛県新居浜市垣生3丁目324番地（市の人工海浜案内）",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "新居浜マリーナの指定管理者はマリンパーク新居浜管理共同企業体（2024-04-01〜2029-03-31）。市が水際までの階段を案内するのは親水護岸。",
+        "route": "半円形の人工海浜のほか、親水護岸は階段で水際まで行けると市が明記。スロープ・手すりあり。座標はオープンデータ ジャパンによる人工海浜の施設代表値。親水護岸とは別。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。公園、マリーナ、護岸で申請先が同じか確認。",
+        "contact": "マリンパーク新居浜 0897-46-4100／新居浜市港湾課 0897-65-1350",
+        "next": "階段の最下段と人工浜の管理境界、当日の通行可否を市港湾課へ確認。 親水護岸の現況、干満時の足場、人工海浜と護岸それぞれの採水手続きを確認。",
+        "sources": [
+          {
+            "title": "新居浜マリーナの指定管理者",
+            "publisher": "新居浜市",
+            "url": "https://www.city.niihama.lg.jp/soshiki/kouwan/kanrisyakettei.html",
+            "date": "2024-02-20",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "親水護岸",
+            "publisher": "新居浜市",
+            "url": "https://www.city.niihama.lg.jp/soshiki/kouwan/4536.html",
+            "date": "2014-12-01",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 33.9905735,
           "longitude": 133.3302959,
@@ -8925,7 +9685,7 @@
     "locality": "宮崎市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn920507search1",
       "turn920507search2"
@@ -9011,6 +9771,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　青島海水浴場 0985-65-1055／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184。 次の確認　進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。",
+        "officialName": "青島海水浴場",
+        "address": "宮崎県宮崎市青島2-233",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。",
+        "route": "JR青島駅徒歩約10分。白砂浜側の青島ビーチセンター「渚の交番」が確認地点。座標はエリアノートGOによる参考位置。",
+        "river": "県図に加江田川があり、個人の現地案内では青島海水浴場から北へ続く海岸沿いに同河口と木崎浜。距離は未測定。",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "青島海水浴場 0985-65-1055／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184",
+        "next": "進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。 本土側の浜と島側の保護区域を区別し、採水位置を確認。",
+        "sources": [
+          {
+            "title": "公共海岸を利用するには？",
+            "publisher": "宮崎県",
+            "url": "https://www.pref.miyazaki.lg.jp/kense/koho/kense-faq/qa_page/28-q03.html",
+            "date": "2025-04-25",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 31.8044444,
+          "longitude": 131.4658333,
+          "kind": "二次地図の参考点",
+          "url": "https://arealog.net/670425/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -9023,7 +9823,7 @@
     "locality": "日向市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [
       "turn920507search1",
       "turn920507search2"
@@ -9077,6 +9877,46 @@
           "landmarkOnly": false,
           "usedAsRepresentative": false
         }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　日向市ふるさとプロモーション課 0982-66-1026／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184。 次の確認　進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。",
+        "officialName": "伊勢ケ浜海水浴場",
+        "address": "宮崎県日向市大字日知屋599番地3",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。",
+        "route": "日向市駅から車約12分。駐車場・ビーチハウスあり。白砂の浜。座標はエリアノートGOによる参考位置。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "日向市ふるさとプロモーション課 0982-66-1026／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184",
+        "next": "進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。 ビーチハウス付近の浜への通路、閉設期の水際利用を確認。",
+        "sources": [
+          {
+            "title": "公共海岸を利用するには？",
+            "publisher": "宮崎県",
+            "url": "https://www.pref.miyazaki.lg.jp/kense/koho/kense-faq/qa_page/28-q03.html",
+            "date": "2025-04-25",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 32.4133333,
+          "longitude": 131.6513889,
+          "kind": "二次地図の参考点",
+          "url": "https://arealog.net/670505/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -9089,7 +9929,7 @@
     "locality": "串間市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「立入可能」・採水未確認",
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認",
     "sourceRefs": [
       "turn920507search1",
       "turn920507search2"
@@ -9143,6 +9983,46 @@
         "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
         "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
         "sourceLevel": "行政・管理者資料あり",
+        "referencePoint": {
+          "latitude": 31.4555781,
+          "longitude": 131.1790798,
+          "kind": "二次地図の参考点",
+          "url": "https://mapfan.com/spots/SCC3A%2CJ%2CBW",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・地域制度｜【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。 撮影：未確認。県の案内は地点別の撮影許可を示さない。 採水未確認。 窓口　串間市商工観光スポーツランド推進課 0987-55-1126／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184。 次の確認　進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。",
+        "officialName": "高松海水浴場",
+        "address": "宮崎県串間市高松",
+        "access": "立入可能",
+        "accessScope": "資料で一般利用が案内された浜・公園の範囲。",
+        "facts": "【地域の制度・適用未確認】宮崎県は他者の迷惑にならない散歩等と土石採取等を区別。漁港・港湾・農地への隣接で担当が変わる。",
+        "route": "JR串間駅から車約15分。港湾広場内に駐車場。沖にヨゴセ島がある遠浅の浜。座標はMapFanによる参考位置。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認。県の案内は地点別の撮影許可を示さない。",
+        "contact": "串間市商工観光スポーツランド推進課 0987-55-1126／県の区分別照会先は漁港 0985-26-7148、港湾 0985-26-7188、農地 0985-32-4470、その他 0985-26-7184",
+        "next": "進入点を地図に示して担当課を特定し、海水のみの取水条件を確認。 港湾広場から一般利用できる浜への動線と港湾区域の境界を確認。",
+        "sources": [
+          {
+            "title": "公共海岸を利用するには？",
+            "publisher": "宮崎県",
+            "url": "https://www.pref.miyazaki.lg.jp/kense/koho/kense-faq/qa_page/28-q03.html",
+            "date": "2025-04-25",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地域制度",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
         "referencePoint": {
           "latitude": 31.4555781,
           "longitude": 131.1790798,
@@ -9661,7 +10541,7 @@
     "locality": "相馬郡新地町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [],
     "riverLinks": [],
     "positions": {
@@ -9743,6 +10623,46 @@
           "usedAsRepresentative": false
         },
         "provisionalId": "TMP-JP-07-04"
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜公園と空中歩道で接続。観光案内では駐車場579台。駐車可能台数から歩道の通年開放は判断できない。 撮影：未確認。 採水未確認。 次の確認　歩道の海側出口から波打ち際までの段差と冬期の閉鎖を確認。",
+        "officialName": "釣師浜海水浴場",
+        "address": "福島県相馬郡新地町谷地小屋字浜畑",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "公園と空中歩道で接続。観光案内では駐車場579台。駐車可能台数から歩道の通年開放は判断できない。",
+        "route": "JR新地駅から徒歩約15分。釣師防災緑地公園と空中歩道でつながる砂浜。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "環境省請負調査の採取測点がある。一般利用者の採水許可・陸上からの経路は未確認。",
+        "filming": "未確認",
+        "contact": "新地町産業振興課 0244-62-2194",
+        "next": "歩道の海側出口から波打ち際までの段差と冬期の閉鎖を確認。 空中歩道と浜の季節外通行を照会。 県の海岸危険箇所図と防波堤立入禁止図も照合。",
+        "sources": [
+          {
+            "title": "新地のうみ",
+            "publisher": "新地町観光サイト",
+            "url": "https://mitaishinchi.jp/umi/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 37.8779062,
+          "longitude": 140.9343376,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/07561/ILSP0000122934_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -9755,7 +10675,7 @@
     "locality": "南相馬市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [],
     "riverLinks": [],
     "positions": {
@@ -9822,6 +10742,38 @@
         "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
         "sourceLevel": "行政・管理者資料あり",
         "provisionalId": "TMP-JP-07-05"
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜ビーチ隣接は第4駐車場（86台）。シャワーの利用日はキャンプ場営業日等に依存。 撮影：未確認。 採水未確認。 次の確認　第4駐車場から堤防を越える一般動線と閉門時間を確認。",
+        "officialName": "北泉海水浴場",
+        "address": "福島県南相馬市原町区北泉字地蔵堂",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "ビーチ隣接は第4駐車場（86台）。シャワーの利用日はキャンプ場営業日等に依存。",
+        "route": "北泉海浜総合公園隣接の砂浜。公園に複数の駐車場あり。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "環境省請負調査の採取測点がある。一般利用者の採水許可・陸上からの経路は未確認。",
+        "filming": "未確認",
+        "contact": "南相馬市 海水浴場案内の担当窓口 0244-24-5263",
+        "next": "第4駐車場から堤防を越える一般動線と閉門時間を確認。 サーフィン利用と干渉しない公共の降り口と監視期間外の動線を確認。 県の海岸危険箇所図と防波堤立入禁止図も照合。 市案内地図の表示中心（37.658818, 141.018220）は位置の照合用。",
+        "sources": [
+          {
+            "title": "設備・アクセス",
+            "publisher": "えぶなみ北泉",
+            "url": "https://evnami-kitaizumi.com/access/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225"
       }
     ]
   },
@@ -9834,7 +10786,7 @@
     "locality": "双葉郡楢葉町",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [],
     "riverLinks": [],
     "positions": {
@@ -9916,6 +10868,46 @@
           "usedAsRepresentative": false
         },
         "provisionalId": "TMP-JP-07-06"
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜復旧工事は2022年完了、2023年にサーフィン大会再開。スポーツ利用実績と現在の立入を区別。 撮影：未確認。 採水未確認。 次の確認　発電所敷地を通らない一般用入口と閉設期の通行を確認。",
+        "officialName": "岩沢海水浴場",
+        "address": "福島県双葉郡楢葉町山田浜字シウ神山地内",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "復旧工事は2022年完了、2023年にサーフィン大会再開。スポーツ利用実績と現在の立入を区別。",
+        "route": "無料駐車場のある遠浅の砂浜。隣接の発電所敷地を進入路としない。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "環境省請負調査の採取測点がある。一般利用者の採水許可・陸上からの経路は未確認。",
+        "filming": "未確認",
+        "contact": "楢葉町産業創生課 0240-23-6105",
+        "next": "発電所敷地を通らない一般用入口と閉設期の通行を確認。 発電所敷地と浜の境界、時間外の歩行範囲を照会。 県の海岸危険箇所図と防波堤立入禁止図も照合。",
+        "sources": [
+          {
+            "title": "スポット紹介・岩沢海水浴場",
+            "publisher": "暮らすなら楢葉",
+            "url": "https://kurasu-naraha.jp/about/spot",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 37.2418176,
+          "longitude": 141.0134129,
+          "kind": "二次地図の参考点",
+          "url": "https://www.mapion.co.jp/phonebook/M04012/07542/ILSP0000122904_ipclm/",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -10109,7 +11101,7 @@
     "locality": "新潟市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [],
     "riverLinks": [],
     "positions": {
@@ -10161,6 +11153,46 @@
           "usedAsRepresentative": false
         },
         "provisionalId": "TMP-JP-12-04"
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜観光案内は巻駅からバス約30分、無料駐車場1,300台。季節周遊便とは区別。サーフィン不可の表示は砂浜の立入禁止を意味しない。 撮影：未確認。 採水未確認。 次の確認　冬季の一般便の停留所と駐車場から砂浜への通路を確認。",
+        "officialName": "角田浜海水浴場",
+        "address": "新潟県新潟市西蒲区角田浜",
+        "access": "未確認",
+        "accessScope": "海水浴場や周辺施設の利用案内を確認。開設期間外の砂浜への一般立入は未確認。",
+        "facts": "観光案内は巻駅からバス約30分、無料駐車場1,300台。季節周遊便とは区別。サーフィン不可の表示は砂浜の立入禁止を意味しない。",
+        "route": "キャンプ場に隣接した砂浜。駐車場あり。夏のぐる～んバス停から徒歩1分。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認",
+        "contact": "新潟市西蒲区産業観光課 0256-72-8417／角田浜観光協会 0256-77-2731",
+        "next": "冬季の一般便の停留所と駐車場から砂浜への通路を確認。 冬の通路と灯台・岩場側の管理区分、バスの最新運行を確認。",
+        "sources": [
+          {
+            "title": "角田浜海水浴場",
+            "publisher": "新潟県観光協会",
+            "url": "https://niigata-kankou.or.jp/spot/detail_7443.html",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 37.79657,
+          "longitude": 138.82385,
+          "kind": "二次地図の参考点",
+          "url": "https://mapcarta.com/ja/W303407993",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -10173,7 +11205,7 @@
     "locality": "新潟市",
     "topicId": "seawater-sampling",
     "lifecycle": "active",
-    "researchStatus": "第五次（暫定）・立入判定「未確認」・採水未確認",
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認",
     "sourceRefs": [],
     "riverLinks": [],
     "positions": {
@@ -10233,6 +11265,46 @@
           "usedAsRepresentative": false
         },
         "provisionalId": "TMP-JP-12-05"
+      },
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・補足｜観光案内では松波町3丁目から徒歩5分、散策利用あり。監視日は2025年分で、現在の判断に使わない。 撮影：未確認。 採水未確認。 次の確認　公園から浜に下りる階段の冬季通行を確認。",
+        "officialName": "関屋浜海水浴場",
+        "address": "新潟県新潟市中央区",
+        "access": "未確認",
+        "accessScope": "海水浴場の開設・利用案内の範囲に限る。期間外の一般立入は未確認。",
+        "facts": "観光案内では松波町3丁目から徒歩5分、散策利用あり。監視日は2025年分で、現在の判断に使わない。",
+        "route": "松波町3丁目バス停。公園と共用の無料駐車場から白砂の浜へ。",
+        "river": "県が定義する西海岸は信濃川から関屋分水路まで。個別の水際との距離は未確認。",
+        "sampling": "未確認",
+        "samplingNote": "個人が海水だけを容器で汲んで持ち帰る場合の許可・届出要否を、参照資料からは確定できない。",
+        "filming": "未確認",
+        "contact": "新潟市中央区地域課 025-223-7054",
+        "next": "公園から浜に下りる階段の冬季通行を確認。 関屋分水路側の通路と工事範囲を照合。",
+        "sources": [
+          {
+            "title": "関屋浜海水浴場",
+            "publisher": "新潟観光コンベンション協会",
+            "url": "https://www.nvcb.or.jp/spot/detail_1276.html",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [
+          "第五次の立入判定・経路・河川・既存の注意事項は前注記を参照"
+        ],
+        "previousSurveyId": "JP-SEA-05-20261225",
+        "referencePoint": {
+          "latitude": 37.918833,
+          "longitude": 139.0180775,
+          "kind": "二次地図の参考点",
+          "url": "https://mapfan.com/spots/SCC3A%2CJ%2CQF",
+          "landmarkOnly": false,
+          "usedAsRepresentative": false
+        }
       }
     ]
   },
@@ -10603,5 +11675,287 @@
         "provisionalId": "TMP-JP-30-04"
       }
     ]
+  },
+  {
+    "id": "SEA-24-06",
+    "name": "国府海水浴場",
+    "countryCode": "JP",
+    "region": "中国",
+    "adminArea": "島根県",
+    "locality": "浜田市下府町",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・候補追加｜浜田県土整備事務所は海水取水を申請不要の例とし、施設を海岸・海底に固定する場合を申請対象と明記。国府海岸は県立自然公園内。 撮影：未確認。自然公園の区域と機材条件を照合。 採水未確認。 JR下府駅から徒歩約10分。駐車場に近い約1kmの白砂の浜。通年のボード利用は観光協会情報。 固定設備を伴わない取水について県事務所の明文あり。当該砂浜の所管、自然公園の条件、作品用の量・持ち帰りは未確認。 窓口　浜田県土整備事務所管理課 0855-29-5779／浜田市観光協会 0855-24-1085。 次の確認　駐車場前の白砂部分の管理者・公園区分を確認。",
+        "officialName": "国府海水浴場",
+        "address": "島根県浜田市下府町",
+        "access": "立入可能",
+        "accessScope": "観光案内の一般利用。",
+        "facts": "浜田県土整備事務所は海水取水を申請不要の例とし、施設を海岸・海底に固定する場合を申請対象と明記。国府海岸は県立自然公園内。",
+        "route": "JR下府駅から徒歩約10分。駐車場に近い約1kmの白砂の浜。通年のボード利用は観光協会情報。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "固定設備を伴わない取水について県事務所の明文あり。当該砂浜の所管、自然公園の条件、作品用の量・持ち帰りは未確認。",
+        "filming": "未確認。自然公園の区域と機材条件を照合。",
+        "contact": "浜田県土整備事務所管理課 0855-29-5779／浜田市観光協会 0855-24-1085",
+        "next": "駐車場前の白砂部分の管理者・公園区分を確認。石見畳ヶ浦へ適用を広げない。 手汲み・持ち帰り条件も確認。",
+        "sources": [
+          {
+            "title": "海岸の許可・申請について",
+            "publisher": "島根県浜田県土整備事務所",
+            "url": "https://www.pref.shimane.lg.jp/infra/river/kikan/hamada_kendo/kaigan_shinsei/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "浜田海岸県立自然公園",
+            "publisher": "島根県",
+            "url": "https://www.pref.shimane.lg.jp/infra/nature/shizen/shimane/shimane_kouen/kenritu-shizen-koen/hamada-kaigan/",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "国府海水浴場",
+            "publisher": "浜田市観光協会",
+            "url": "https://kankou-hamada.or.jp/guidepost/6200",
+            "date": "未確認",
+            "checked": "2026-12-25",
+            "type": "観光・参考"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [],
+        "provisionalId": "TMP-JP-24-06"
+      }
+    ],
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認"
+  },
+  {
+    "id": "SEA-27-04",
+    "name": "はなぐり海水浴場",
+    "countryCode": "JP",
+    "region": "中国",
+    "adminArea": "山口県",
+    "locality": "下松市笠戸島",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・候補追加｜市が開設期間外も駐車場と砂浜への入場可と明示。スロープは浜辺まで。 撮影：イベント利用は事前申請。個人撮影は未確認。 採水未確認。 駐車場からスロープで人工浜へ。海上遊歩道と砂浜を区別。 水だけを手で汲み、作品用に持ち帰る条件は未確認。 窓口　下松市 0833-45-1820。 次の確認　スロープ末端から潮位別の水際までの距離と管理境界を確認。",
+        "officialName": "はなぐり海水浴場",
+        "address": "山口県下松市笠戸島",
+        "access": "立入可能",
+        "accessScope": "市の案内する砂浜に限る。",
+        "facts": "市が開設期間外も駐車場と砂浜への入場可と明示。スロープは浜辺まで。",
+        "route": "駐車場からスロープで人工浜へ。海上遊歩道と砂浜を区別。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "水だけを手で汲み、作品用に持ち帰る条件は未確認。",
+        "filming": "イベント利用は事前申請。個人撮影は未確認。",
+        "contact": "下松市 0833-45-1820",
+        "next": "スロープ末端から潮位別の水際までの距離と管理境界を確認。 手汲み・持ち帰り条件も確認。",
+        "sources": [
+          {
+            "title": "はなぐり海水浴場について",
+            "publisher": "下松市",
+            "url": "https://www.city.kudamatsu.lg.jp/chiiki/kankou/hanaguri.html",
+            "date": "2025-05-14",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [],
+        "provisionalId": "TMP-JP-27-04"
+      }
+    ],
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認"
+  },
+  {
+    "id": "SEA-09-04",
+    "name": "興津海水浴場",
+    "countryCode": "JP",
+    "region": "関東",
+    "adminArea": "千葉県",
+    "locality": "勝浦市興津",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・候補追加｜市が開設期間中の波打ち際への経路を明示。水陸両用車いすは無料・要介助・事前予約。条件付きは設備利用について。閉設期の立入制限は未確認。 撮影：未確認。守谷の手続を転用しない。 採水未確認。 JR上総興津駅から徒歩約5分。開設期にビーチマットで波打ち際へ。干潮時に岩場が出る。 水だけを手で汲み、作品用に持ち帰る条件は未確認。 窓口　勝浦市観光担当 0470-73-6641／貸出予約は勝浦市観光協会。 次の確認　マット撤去後の一般経路と岩場を避けられる区間を確認。",
+        "officialName": "興津海水浴場",
+        "address": "千葉県勝浦市興津",
+        "access": "条件付き",
+        "accessScope": "開設期間の設備経由に限る。",
+        "facts": "市が開設期間中の波打ち際への経路を明示。水陸両用車いすは無料・要介助・事前予約。条件付きは設備利用について。閉設期の立入制限は未確認。",
+        "route": "JR上総興津駅から徒歩約5分。開設期にビーチマットで波打ち際へ。干潮時に岩場が出る。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "水だけを手で汲み、作品用に持ち帰る条件は未確認。",
+        "filming": "未確認。守谷の手続を転用しない。",
+        "contact": "勝浦市観光担当 0470-73-6641／貸出予約は勝浦市観光協会",
+        "next": "マット撤去後の一般経路と岩場を避けられる区間を確認。 手汲み・持ち帰り条件も確認。",
+        "sources": [
+          {
+            "title": "興津海水浴場のブルーフラッグ認証・利用案内",
+            "publisher": "勝浦市",
+            "url": "https://www.city.katsuura.lg.jp/page/1722.html",
+            "date": "2026-05-19",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "海水浴",
+            "publisher": "勝浦市",
+            "url": "https://www.city.katsuura.lg.jp/site/city-promotion/3883.html",
+            "date": "2024-08-19",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [],
+        "provisionalId": "TMP-JP-09-04"
+      }
+    ],
+    "researchStatus": "第六次・立入判定「条件付き」・採水未確認"
+  },
+  {
+    "id": "SEA-16-04",
+    "name": "用宗海岸",
+    "countryCode": "JP",
+    "region": "中部",
+    "adminArea": "静岡県",
+    "locality": "静岡市駿河区用宗",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・候補追加｜2026年7月19日〜8月23日の開設は終了。撮影案内は通年の水際開放を保証しない。 撮影：市回答では撮影許可申請・使用料不要。開設中は観光政策課へ事前相談。他者の映り込みや利用妨害を避ける。 採水未確認。 JR用宗駅から徒歩約8分。用宗老人福祉センター南側の海岸。浜の材質と水際の段差は未確認。 水だけを手で汲み、作品用に持ち帰る条件は未確認。 窓口　静岡市観光政策課 054-354-2184。 次の確認　センター南側の浜への降り口と管理者、手汲みの扱いを確認。",
+        "officialName": "用宗海岸",
+        "address": "静岡県静岡市駿河区用宗",
+        "access": "未確認",
+        "accessScope": "閉設期の水際は未確認。",
+        "facts": "2026年7月19日〜8月23日の開設は終了。撮影案内は通年の水際開放を保証しない。",
+        "route": "JR用宗駅から徒歩約8分。用宗老人福祉センター南側の海岸。浜の材質と水際の段差は未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "水だけを手で汲み、作品用に持ち帰る条件は未確認。",
+        "filming": "市回答では撮影許可申請・使用料不要。開設中は観光政策課へ事前相談。他者の映り込みや利用妨害を避ける。",
+        "contact": "静岡市観光政策課 054-354-2184",
+        "next": "センター南側の浜への降り口と管理者、手汲みの扱いを確認。 手汲み・持ち帰り条件も確認。",
+        "sources": [
+          {
+            "title": "用宗海岸での撮影について",
+            "publisher": "静岡市",
+            "url": "https://www.city.shizuoka.lg.jp/s2473/faq/s000001.html",
+            "date": "2026-02-02",
+            "checked": "2026-12-25",
+            "type": "行政"
+          },
+          {
+            "title": "静岡市の海水浴場（用宗海岸）",
+            "publisher": "静岡市",
+            "url": "https://www.city.shizuoka.lg.jp/s4852/s004430.html",
+            "date": "2026-08-27",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [],
+        "provisionalId": "TMP-JP-16-04"
+      }
+    ],
+    "researchStatus": "第六次・立入判定「未確認」・採水未確認"
+  },
+  {
+    "id": "SEA-35-04",
+    "name": "鍋松原海岸しおまちパーク",
+    "countryCode": "JP",
+    "region": "九州",
+    "adminArea": "熊本県",
+    "locality": "玉名市岱明町鍋",
+    "topicId": "seawater-sampling",
+    "lifecycle": "active",
+    "sourceRefs": [],
+    "riverLinks": [],
+    "positions": {
+      "representative": null,
+      "waterfront": null,
+      "sampling": null
+    },
+    "verificationNotes": [
+      {
+        "surveyId": "JP-SEA-06-20261225",
+        "checked": "2026-12-25",
+        "text": "2026-12-25｜第六次調査・候補追加｜2022年度以降は海水浴場を開設せず、監視員なし。市の利用表では原則遊泳禁止。砂遊びや水遊びは制限しないと明記。 撮影：前撮り・ドローン用の利用届あり。通常の作品撮影への適用は未確認。 採水未確認。 遊歩道から人工砂浜側へ。干潮時の水際距離や足場は未確認。 水だけを手で汲み、作品用に持ち帰る条件は未確認。 窓口　潮湯（施設利用）0968-57-4377。 次の確認　入水せず汲める潮位・泥底の範囲と水の持ち帰りを確認。",
+        "officialName": "鍋松原海岸しおまちパーク",
+        "address": "熊本県玉名市岱明町鍋",
+        "access": "立入可能",
+        "accessScope": "市の案内する砂浜に限る。",
+        "facts": "2022年度以降は海水浴場を開設せず、監視員なし。市の利用表では原則遊泳禁止。砂遊びや水遊びは制限しないと明記。",
+        "route": "遊歩道から人工砂浜側へ。干潮時の水際距離や足場は未確認。",
+        "river": "未確認",
+        "sampling": "未確認",
+        "samplingNote": "水だけを手で汲み、作品用に持ち帰る条件は未確認。",
+        "filming": "前撮り・ドローン用の利用届あり。通常の作品撮影への適用は未確認。",
+        "contact": "潮湯（施設利用）0968-57-4377",
+        "next": "入水せず汲める潮位・泥底の範囲と水の持ち帰りを確認。 手汲み・持ち帰り条件も確認。",
+        "sources": [
+          {
+            "title": "鍋松原海岸しおまちパーク情報",
+            "publisher": "玉名市",
+            "url": "https://www.city.tamana.lg.jp/q/aview/423/10658.html",
+            "date": "2026-04-24",
+            "checked": "2026-12-25",
+            "type": "行政"
+          }
+        ],
+        "sourceLevel": "地点別",
+        "carriedForward": [],
+        "provisionalId": "TMP-JP-35-04"
+      }
+    ],
+    "researchStatus": "第六次・立入判定「立入可能」・採水未確認"
   }
 ]
